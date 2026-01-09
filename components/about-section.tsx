@@ -10,6 +10,7 @@ const journeySteps = [
     year: "2019-2021",
     title: "Academic Excellence",
     description: "Secured 29th rank in HP Board Class 10 among 50,000+ students. Selected for State-Level INSPIRE Science Project Scheme, showcasing early problem-solving abilities.",
+    shortDescription: "29th rank in HP Board Class 10. Selected for INSPIRE Science Project Scheme.",
     icon: GraduationCap,
     color: "from-blue-500 to-indigo-500"
   },
@@ -17,6 +18,7 @@ const journeySteps = [
     year: "2022-2023",
     title: "Coding Mastery & DSA",
     description: "Started B.Tech Engineering at NIT Hamirpur . Solved 250+ Data Structures and Algorithms problems across LeetCode, GeeksforGeeks, and competitive programming platforms. Mastered full-stack development technologies and analytical thinking.",
+    shortDescription: "B.Tech at NIT Hamirpur. Solved 250+ DSA problems. Mastered full-stack development.",
     icon: Code,
     color: "from-blue-500 to-cyan-500"
   },
@@ -24,6 +26,7 @@ const journeySteps = [
     year: "2023-2024",
     title: "Leadership & Innovation",
     description: "Coordinator at Entrepreneurship Cell, NIT Hamirpur. Leading E-Summit and workshops, expanding participation by partnering with 5+ organizations and 3+ guest speakers. Organized tech events and managed volunteer teams.",
+    shortDescription: "E-Cell Coordinator at NIT Hamirpur. Led E-Summit, partnered with 5+ organizations.",
     icon: Rocket,
     color: "from-purple-500 to-pink-500"
   },
@@ -31,6 +34,7 @@ const journeySteps = [
     year: "2024-Present",
     title: "Professional Growth",
     description: "Software Development Intern at Stellar Aviation, working on full-stack development projects for aviation solutions. Contributing to web applications, API development, and database management. Gaining hands-on experience in modern development practices.",
+    shortDescription: "SDE Intern at Stellar Aviation. Full-stack development for aviation solutions.",
     icon: Target,
     color: "from-green-500 to-teal-500"
   }
@@ -216,8 +220,13 @@ export default function AboutSection() {
                           <h4 className="text-xl font-bold mb-3 group-hover:gradient-text transition-all">
                             {step.title}
                           </h4>
-                          <p className="text-muted-foreground leading-relaxed">
+                          {/* Full description on desktop */}
+                          <p className="hidden md:block text-muted-foreground leading-relaxed">
                             {step.description}
+                          </p>
+                          {/* Short description on mobile */}
+                          <p className="block md:hidden text-muted-foreground leading-relaxed text-sm">
+                            {step.shortDescription}
                           </p>
                         </div>
                       </div>
