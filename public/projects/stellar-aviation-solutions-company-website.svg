@@ -1,0 +1,52 @@
+<svg width="400" height="250" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="aviationBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0c4a6e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0369a1;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="planeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d97706;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background with sky -->
+  <rect width="400" height="250" fill="url(#aviationBg)"/>
+
+  <!-- Clouds -->
+  <circle cx="100" cy="80" r="25" fill="white" opacity="0.3"/>
+  <circle cx="125" cy="75" r="20" fill="white" opacity="0.3"/>
+  <circle cx="280" cy="60" r="30" fill="white" opacity="0.3"/>
+  <circle cx="310" cy="65" r="25" fill="white" opacity="0.3"/>
+
+  <!-- Airplane -->
+  <g transform="translate(150,120)">
+    <!-- Fuselage -->
+    <ellipse cx="0" cy="0" rx="60" ry="8" fill="url(#planeGradient)"/>
+    <!-- Wings -->
+    <ellipse cx="0" cy="-5" rx="40" ry="3" fill="url(#planeGradient)"/>
+    <!-- Tail -->
+    <rect x="-50" y="-15" width="4" height="15" fill="url(#planeGradient)"/>
+    <!-- Windows -->
+    <circle cx="-20" cy="-2" r="2" fill="#1e40af"/>
+    <circle cx="-5" cy="-2" r="2" fill="#1e40af"/>
+    <circle cx="10" cy="-2" r="2" fill="#1e40af"/>
+    <circle cx="25" cy="-2" r="2" fill="#1e40af"/>
+  </g>
+
+  <!-- Runway lines -->
+  <g stroke="white" stroke-width="2" opacity="0.6">
+    <line x1="50" y1="200" x2="350" y2="200"/>
+    <line x1="50" y1="210" x2="350" y2="210"/>
+    <line x1="50" y1="220" x2="350" y2="220"/>
+  </g>
+
+  <!-- Dashboard elements -->
+  <rect x="250" y="30" width="120" height="60" rx="5" fill="rgba(255,255,255,0.1)" stroke="white" stroke-width="1"/>
+  <text x="310" y="50" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="10" font-weight="bold">Flight Data</text>
+  <text x="310" y="65" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="8">Lead Capture</text>
+
+  <!-- Title -->
+  <text x="20" y="30" fill="#f59e0b" font-family="Arial, sans-serif" font-size="16" font-weight="bold">Aviation Solutions</text>
+  <text x="20" y="50" fill="#ffffff" font-family="Arial, sans-serif" font-size="12" opacity="0.8">Company Website & Lead Generation</text>
+</svg>
